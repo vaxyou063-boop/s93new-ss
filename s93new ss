@@ -1,0 +1,474 @@
+--[=[
+ d888b  db    db d888888b      .d888b.      db      db    db  .d8b.  
+88' Y8b 88    88   `88'        VP  `8D      88      88    88 d8' `8b 
+88      88    88    88            odD'      88      88    88 88ooo88 
+88  ooo 88    88    88          .88'        88      88    88 88~~~88 
+88. ~8~ 88b  d88   .88.        j88.         88booo. 88b  d88 88   88    @uniquadev
+ Y888P  ~Y8888P' Y888888P      888888D      Y88888P ~Y8888P' YP   YP  CONVERTER 
+
+designed using localmaze gui creator
+]=]
+
+-- Instances: 34 | Scripts: 9 | Modules: 0 | Tags: 0
+local LMG2L = {};
+
+-- Players.brrbrrpatabim430.PlayerGui.SsS93new
+LMG2L["SsS93new_1"] = Instance.new("ScreenGui", game:GetService("Players").LocalPlayer:WaitForChild("PlayerGui"));
+LMG2L["SsS93new_1"]["Name"] = [[SsS93new]];
+LMG2L["SsS93new_1"]["ZIndexBehavior"] = Enum.ZIndexBehavior.Sibling;
+LMG2L["SsS93new_1"]["ResetOnSpawn"] = false;
+
+
+-- Players.brrbrrpatabim430.PlayerGui.SsS93new.Gui
+LMG2L["Gui_2"] = Instance.new("Frame", LMG2L["SsS93new_1"]);
+LMG2L["Gui_2"]["Active"] = true;
+LMG2L["Gui_2"]["BorderSizePixel"] = 0;
+LMG2L["Gui_2"]["BackgroundColor3"] = Color3.fromRGB(0, 0, 0);
+LMG2L["Gui_2"]["Size"] = UDim2.new(0, 382, 0, 220);
+LMG2L["Gui_2"]["Position"] = UDim2.new(0, 264, 0, 28);
+LMG2L["Gui_2"]["Name"] = [[Gui]];
+LMG2L["Gui_2"]["BackgroundTransparency"] = 0.2;
+
+
+-- Players.brrbrrpatabim430.PlayerGui.SsS93new.Gui.close
+LMG2L["close_3"] = Instance.new("TextButton", LMG2L["Gui_2"]);
+LMG2L["close_3"]["BorderSizePixel"] = 0;
+LMG2L["close_3"]["TextSize"] = 24;
+LMG2L["close_3"]["TextColor3"] = Color3.fromRGB(0, 0, 0);
+LMG2L["close_3"]["BackgroundColor3"] = Color3.fromRGB(255, 0, 0);
+LMG2L["close_3"]["FontFace"] = Font.new([[rbxasset://fonts/families/Arial.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+LMG2L["close_3"]["Size"] = UDim2.new(0, 38, 0, 34);
+LMG2L["close_3"]["Text"] = [[X]];
+LMG2L["close_3"]["Name"] = [[close]];
+LMG2L["close_3"]["Position"] = UDim2.new(0, 340, 0, 2);
+
+
+-- Players.brrbrrpatabim430.PlayerGui.SsS93new.Gui.close.UICorner
+LMG2L["UICorner_4"] = Instance.new("UICorner", LMG2L["close_3"]);
+
+
+
+-- Players.brrbrrpatabim430.PlayerGui.SsS93new.Gui.close.LocalScript
+LMG2L["LocalScript_5"] = Instance.new("LocalScript", LMG2L["close_3"]);
+
+
+
+-- Players.brrbrrpatabim430.PlayerGui.SsS93new.Gui.name
+LMG2L["name_6"] = Instance.new("TextLabel", LMG2L["Gui_2"]);
+LMG2L["name_6"]["BorderSizePixel"] = 0;
+LMG2L["name_6"]["TextSize"] = 17;
+LMG2L["name_6"]["BackgroundColor3"] = Color3.fromRGB(116, 116, 116);
+LMG2L["name_6"]["FontFace"] = Font.new([[rbxasset://fonts/families/Arial.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+LMG2L["name_6"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
+LMG2L["name_6"]["BackgroundTransparency"] = 1;
+LMG2L["name_6"]["Size"] = UDim2.new(0, 112, 0, 34);
+LMG2L["name_6"]["Text"] = [[Player.name]];
+LMG2L["name_6"]["Name"] = [[name]];
+LMG2L["name_6"]["Position"] = UDim2.new(0, 224, 0, 2);
+
+
+-- Players.brrbrrpatabim430.PlayerGui.SsS93new.Gui.name.LocalScript
+LMG2L["LocalScript_7"] = Instance.new("LocalScript", LMG2L["name_6"]);
+
+
+
+-- Players.brrbrrpatabim430.PlayerGui.SsS93new.Gui.Gun 1
+LMG2L["Gun 1_8"] = Instance.new("TextButton", LMG2L["Gui_2"]);
+LMG2L["Gun 1_8"]["BorderSizePixel"] = 0;
+LMG2L["Gun 1_8"]["TextSize"] = 14;
+LMG2L["Gun 1_8"]["TextColor3"] = Color3.fromRGB(0, 0, 0);
+LMG2L["Gun 1_8"]["BackgroundColor3"] = Color3.fromRGB(150, 150, 150);
+LMG2L["Gun 1_8"]["FontFace"] = Font.new([[rbxasset://fonts/families/Arial.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+LMG2L["Gun 1_8"]["Size"] = UDim2.new(0, 142, 0, 34);
+LMG2L["Gun 1_8"]["Text"] = [[Gun I]];
+LMG2L["Gun 1_8"]["Name"] = [[Gun 1]];
+LMG2L["Gun 1_8"]["Position"] = UDim2.new(0, 238, 0, 44);
+
+
+-- Players.brrbrrpatabim430.PlayerGui.SsS93new.Gui.Gun 1.UICorner
+LMG2L["UICorner_9"] = Instance.new("UICorner", LMG2L["Gun 1_8"]);
+
+
+
+-- Players.brrbrrpatabim430.PlayerGui.SsS93new.Gui.Gun 1.LocalScript
+LMG2L["LocalScript_a"] = Instance.new("LocalScript", LMG2L["Gun 1_8"]);
+
+
+
+-- Players.brrbrrpatabim430.PlayerGui.SsS93new.Gui.UIStroke
+LMG2L["UIStroke_b"] = Instance.new("UIStroke", LMG2L["Gui_2"]);
+LMG2L["UIStroke_b"]["Thickness"] = 2;
+LMG2L["UIStroke_b"]["Color"] = Color3.fromRGB(255, 183, 37);
+
+
+-- Players.brrbrrpatabim430.PlayerGui.SsS93new.Gui.UICorner
+LMG2L["UICorner_c"] = Instance.new("UICorner", LMG2L["Gui_2"]);
+
+
+
+-- Players.brrbrrpatabim430.PlayerGui.SsS93new.Gui.Executor 
+LMG2L["Executor _d"] = Instance.new("TextButton", LMG2L["Gui_2"]);
+LMG2L["Executor _d"]["BorderSizePixel"] = 0;
+LMG2L["Executor _d"]["TextSize"] = 12;
+LMG2L["Executor _d"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
+LMG2L["Executor _d"]["BackgroundColor3"] = Color3.fromRGB(255, 30, 4);
+LMG2L["Executor _d"]["FontFace"] = Font.new([[rbxasset://fonts/families/Arial.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+LMG2L["Executor _d"]["Size"] = UDim2.new(0, 84, 0, 40);
+LMG2L["Executor _d"]["Text"] = [[Executor ]];
+LMG2L["Executor _d"]["Name"] = [[Executor ]];
+LMG2L["Executor _d"]["Position"] = UDim2.new(0, 14, 0, 170);
+
+
+-- Players.brrbrrpatabim430.PlayerGui.SsS93new.Gui.Executor .UICorner
+LMG2L["UICorner_e"] = Instance.new("UICorner", LMG2L["Executor _d"]);
+
+
+
+-- Players.brrbrrpatabim430.PlayerGui.SsS93new.Gui.Executor .LocalScript
+LMG2L["LocalScript_f"] = Instance.new("LocalScript", LMG2L["Executor _d"]);
+
+
+
+-- Players.brrbrrpatabim430.PlayerGui.SsS93new.Gui.Executor .UIStroke
+LMG2L["UIStroke_10"] = Instance.new("UIStroke", LMG2L["Executor _d"]);
+LMG2L["UIStroke_10"]["ApplyStrokeMode"] = Enum.ApplyStrokeMode.Border;
+LMG2L["UIStroke_10"]["Thickness"] = 1.5;
+LMG2L["UIStroke_10"]["Color"] = Color3.fromRGB(254, 182, 37);
+
+
+-- Players.brrbrrpatabim430.PlayerGui.SsS93new.Gui.R6
+LMG2L["R6_11"] = Instance.new("TextButton", LMG2L["Gui_2"]);
+LMG2L["R6_11"]["BorderSizePixel"] = 0;
+LMG2L["R6_11"]["TextSize"] = 14;
+LMG2L["R6_11"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
+LMG2L["R6_11"]["BackgroundColor3"] = Color3.fromRGB(29, 11, 243);
+LMG2L["R6_11"]["FontFace"] = Font.new([[rbxasset://fonts/families/Arial.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+LMG2L["R6_11"]["Size"] = UDim2.new(0, 64, 0, 40);
+LMG2L["R6_11"]["Text"] = [[R6]];
+LMG2L["R6_11"]["Name"] = [[R6]];
+LMG2L["R6_11"]["Position"] = UDim2.new(0, 104, 0, 170);
+
+
+-- Players.brrbrrpatabim430.PlayerGui.SsS93new.Gui.R6.UICorner
+LMG2L["UICorner_12"] = Instance.new("UICorner", LMG2L["R6_11"]);
+
+
+
+-- Players.brrbrrpatabim430.PlayerGui.SsS93new.Gui.R6.LocalScript
+LMG2L["LocalScript_13"] = Instance.new("LocalScript", LMG2L["R6_11"]);
+
+
+
+-- Players.brrbrrpatabim430.PlayerGui.SsS93new.Gui.R6.UIStroke
+LMG2L["UIStroke_14"] = Instance.new("UIStroke", LMG2L["R6_11"]);
+LMG2L["UIStroke_14"]["ApplyStrokeMode"] = Enum.ApplyStrokeMode.Border;
+LMG2L["UIStroke_14"]["Thickness"] = 1.5;
+LMG2L["UIStroke_14"]["Color"] = Color3.fromRGB(255, 183, 18);
+
+
+-- Players.brrbrrpatabim430.PlayerGui.SsS93new.Gui.TextBox
+LMG2L["TextBox_15"] = Instance.new("TextBox", LMG2L["Gui_2"]);
+LMG2L["TextBox_15"]["BorderSizePixel"] = 0;
+LMG2L["TextBox_15"]["TextWrapped"] = true;
+LMG2L["TextBox_15"]["TextSize"] = 9;
+LMG2L["TextBox_15"]["TextColor3"] = Color3.fromRGB(255, 253, 245);
+LMG2L["TextBox_15"]["BackgroundColor3"] = Color3.fromRGB(152, 152, 152);
+LMG2L["TextBox_15"]["FontFace"] = Font.new([[rbxasset://fonts/families/Arial.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+LMG2L["TextBox_15"]["MultiLine"] = true;
+LMG2L["TextBox_15"]["Size"] = UDim2.new(0, 224, 0, 122);
+LMG2L["TextBox_15"]["Position"] = UDim2.new(0, 10, 0, 42);
+LMG2L["TextBox_15"]["Text"] = [[print('Hello World!');]];
+
+
+-- Players.brrbrrpatabim430.PlayerGui.SsS93new.Gui.TextBox.UICorner
+LMG2L["UICorner_16"] = Instance.new("UICorner", LMG2L["TextBox_15"]);
+
+
+
+-- Players.brrbrrpatabim430.PlayerGui.SsS93new.Gui.UIDragDetector
+LMG2L["UIDragDetector_17"] = Instance.new("UIDragDetector", LMG2L["Gui_2"]);
+LMG2L["UIDragDetector_17"]["Enabled"] = true;
+
+
+-- Players.brrbrrpatabim430.PlayerGui.SsS93new.Gui.UIDragDetector.LocalScript
+LMG2L["LocalScript_18"] = Instance.new("LocalScript", LMG2L["UIDragDetector_17"]);
+
+
+
+-- Players.brrbrrpatabim430.PlayerGui.SsS93new.Gui.TextLabel
+LMG2L["TextLabel_19"] = Instance.new("TextLabel", LMG2L["Gui_2"]);
+LMG2L["TextLabel_19"]["TextStrokeTransparency"] = 0;
+LMG2L["TextLabel_19"]["BorderSizePixel"] = 0;
+LMG2L["TextLabel_19"]["TextSize"] = 36;
+LMG2L["TextLabel_19"]["TextStrokeColor3"] = Color3.fromRGB(255, 197, 29);
+LMG2L["TextLabel_19"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+LMG2L["TextLabel_19"]["FontFace"] = Font.new([[rbxasset://fonts/families/Zekton.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+LMG2L["TextLabel_19"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
+LMG2L["TextLabel_19"]["BackgroundTransparency"] = 1;
+LMG2L["TextLabel_19"]["Size"] = UDim2.new(0, 336, 0, 34);
+LMG2L["TextLabel_19"]["Text"] = [[S93new ss f3x]];
+LMG2L["TextLabel_19"]["Position"] = UDim2.new(0, -54, 0, 4);
+
+
+-- Players.brrbrrpatabim430.PlayerGui.SsS93new.Gui.Gun 2
+LMG2L["Gun 2_1a"] = Instance.new("TextButton", LMG2L["Gui_2"]);
+LMG2L["Gun 2_1a"]["BorderSizePixel"] = 0;
+LMG2L["Gun 2_1a"]["TextSize"] = 14;
+LMG2L["Gun 2_1a"]["TextColor3"] = Color3.fromRGB(0, 0, 0);
+LMG2L["Gun 2_1a"]["BackgroundColor3"] = Color3.fromRGB(150, 150, 150);
+LMG2L["Gun 2_1a"]["FontFace"] = Font.new([[rbxasset://fonts/families/Arial.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+LMG2L["Gun 2_1a"]["Size"] = UDim2.new(0, 142, 0, 34);
+LMG2L["Gun 2_1a"]["Text"] = [[Katana]];
+LMG2L["Gun 2_1a"]["Name"] = [[Gun 2]];
+LMG2L["Gun 2_1a"]["Position"] = UDim2.new(0, 238, 0, 80);
+
+
+-- Players.brrbrrpatabim430.PlayerGui.SsS93new.Gui.Gun 2.UICorner
+LMG2L["UICorner_1b"] = Instance.new("UICorner", LMG2L["Gun 2_1a"]);
+
+
+
+-- Players.brrbrrpatabim430.PlayerGui.SsS93new.Gui.Gun 2.LocalScript
+LMG2L["LocalScript_1c"] = Instance.new("LocalScript", LMG2L["Gun 2_1a"]);
+
+
+
+-- Players.brrbrrpatabim430.PlayerGui.SsS93new.Gui.Color
+LMG2L["Color_1d"] = Instance.new("TextButton", LMG2L["Gui_2"]);
+LMG2L["Color_1d"]["BorderSizePixel"] = 0;
+LMG2L["Color_1d"]["TextSize"] = 14;
+LMG2L["Color_1d"]["TextColor3"] = Color3.fromRGB(0, 0, 0);
+LMG2L["Color_1d"]["BackgroundColor3"] = Color3.fromRGB(150, 150, 150);
+LMG2L["Color_1d"]["FontFace"] = Font.new([[rbxasset://fonts/families/Arial.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+LMG2L["Color_1d"]["Size"] = UDim2.new(0, 142, 0, 34);
+LMG2L["Color_1d"]["Text"] = [[Gun II]];
+LMG2L["Color_1d"]["Name"] = [[Color]];
+LMG2L["Color_1d"]["Position"] = UDim2.new(0, 238, 0, 116);
+
+
+-- Players.brrbrrpatabim430.PlayerGui.SsS93new.Gui.Color.UICorner
+LMG2L["UICorner_1e"] = Instance.new("UICorner", LMG2L["Color_1d"]);
+
+
+
+-- Players.brrbrrpatabim430.PlayerGui.SsS93new.Gui.Color.LocalScript
+LMG2L["LocalScript_1f"] = Instance.new("LocalScript", LMG2L["Color_1d"]);
+
+
+
+-- Players.brrbrrpatabim430.PlayerGui.SsS93new.Gui.Head snake
+LMG2L["Head snake_20"] = Instance.new("TextButton", LMG2L["Gui_2"]);
+LMG2L["Head snake_20"]["BorderSizePixel"] = 0;
+LMG2L["Head snake_20"]["TextSize"] = 14;
+LMG2L["Head snake_20"]["TextColor3"] = Color3.fromRGB(0, 0, 0);
+LMG2L["Head snake_20"]["BackgroundColor3"] = Color3.fromRGB(150, 150, 150);
+LMG2L["Head snake_20"]["FontFace"] = Font.new([[rbxasset://fonts/families/Arial.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+LMG2L["Head snake_20"]["Size"] = UDim2.new(0, 142, 0, 34);
+LMG2L["Head snake_20"]["Text"] = [[Head snake]];
+LMG2L["Head snake_20"]["Name"] = [[Head snake]];
+LMG2L["Head snake_20"]["Position"] = UDim2.new(0, 238, 0, 152);
+
+
+-- Players.brrbrrpatabim430.PlayerGui.SsS93new.Gui.Head snake.UICorner
+LMG2L["UICorner_21"] = Instance.new("UICorner", LMG2L["Head snake_20"]);
+
+
+
+-- Players.brrbrrpatabim430.PlayerGui.SsS93new.Gui.Head snake.LocalScript
+LMG2L["LocalScript_22"] = Instance.new("LocalScript", LMG2L["Head snake_20"]);
+
+
+
+-- Players.brrbrrpatabim430.PlayerGui.SsS93new.Gui.close.LocalScript
+local function C_5()
+	local script = LMG2L["LocalScript_5"];
+	local button = script.Parent
+local gui = button:FindFirstAncestorOfClass("ScreenGui")
+
+button.MouseButton1Click:Connect(function()
+	if gui then
+		gui.Enabled = false
+	end
+end)
+end;
+task.spawn(C_5);
+-- Players.brrbrrpatabim430.PlayerGui.SsS93new.Gui.name.LocalScript
+local function C_7()
+	local script = LMG2L["LocalScript_7"];
+	local Players = game:GetService("Players")
+local player = Players.LocalPlayer
+local label = script.Parent
+
+local function updateName()
+	if player.DisplayName and player.DisplayName ~= "" then
+		label.Text = player.DisplayName
+	else
+		label.Text = player.Name
+	end
+end
+
+updateName()
+
+player:GetPropertyChangedSignal("DisplayName"):Connect(updateName)
+end;
+task.spawn(C_7);
+-- Players.brrbrrpatabim430.PlayerGui.SsS93new.Gui.Gun 1.LocalScript
+local function C_a()
+	local script = LMG2L["LocalScript_a"];
+	script.Parent.MouseButton1Click:Connect(function() 
+  local ReplicatedStorage = game:GetService("ReplicatedStorage")
+  local RequestCommand = ReplicatedStorage:WaitForChild("HDAdminHDClient").Signals.RequestCommandSilent
+  RequestCommand:InvokeServer(";gear me 116693764")
+ end)
+end;
+task.spawn(C_a);
+-- Players.brrbrrpatabim430.PlayerGui.SsS93new.Gui.Executor .LocalScript
+local function C_f()
+	local script = LMG2L["LocalScript_f"];
+	local button = script.Parent
+local gui = button.Parent
+local textbox = gui:WaitForChild("TextBox")
+
+button.MouseButton1Click:Connect(function()
+    local code = textbox.Text
+    local func, err = loadstring(code)
+    if func then
+        func()
+    else
+        warn("Error in code: "..err)
+    end
+end)
+end;
+task.spawn(C_f);
+-- Players.brrbrrpatabim430.PlayerGui.SsS93new.Gui.R6.LocalScript
+local function C_13()
+	local script = LMG2L["LocalScript_13"];
+	script.Parent.MouseButton1Click:Connect(function() 
+  local ReplicatedStorage = game:GetService("ReplicatedStorage")
+  local RequestCommand = ReplicatedStorage:WaitForChild("HDAdminHDClient").Signals.RequestCommandSilent
+  RequestCommand:InvokeServer(";R6 me")
+ end)
+end;
+task.spawn(C_13);
+-- Players.brrbrrpatabim430.PlayerGui.SsS93new.Gui.UIDragDetector.LocalScript
+local function C_18()
+	local script = LMG2L["LocalScript_18"];
+	local function C_18()
+    local script = LMG2L["LocalScript_18"]
+    local gui = script.Parent.Parent -- Frame "Gui"
+    local drag = script.Parent -- UIDragDetector
+
+    drag.DragStyle = Enum.UIDragDetectorDragStyle.TranslateLine
+    drag.ResponseStyle = Enum.UIDragDetectorResponseStyle.Offset
+    drag.ReferenceFrame = gui
+end
+end;
+task.spawn(C_18);
+-- Players.brrbrrpatabim430.PlayerGui.SsS93new.Gui.Gun 2.LocalScript
+local function C_1c()
+	local script = LMG2L["LocalScript_1c"];
+	script.Parent.MouseButton1Click:Connect(function() 
+  local ReplicatedStorage = game:GetService("ReplicatedStorage")
+  local RequestCommand = ReplicatedStorage:WaitForChild("HDAdminHDClient").Signals.RequestCommandSilent
+  RequestCommand:InvokeServer(";gear me 108149175")
+ end)
+end;
+task.spawn(C_1c);
+-- Players.brrbrrpatabim430.PlayerGui.SsS93new.Gui.Color.LocalScript
+local function C_1f()
+	local script = LMG2L["LocalScript_1f"];
+	script.Parent.MouseButton1Click:Connect(function() 
+  local ReplicatedStorage = game:GetService("ReplicatedStorage")
+  local RequestCommand = ReplicatedStorage:WaitForChild("HDAdminHDClient").Signals.RequestCommandSilent
+  RequestCommand:InvokeServer(";gear me 94233344")
+ end)
+end;
+task.spawn(C_1f);
+-- Players.brrbrrpatabim430.PlayerGui.SsS93new.Gui.Head snake.LocalScript
+local function C_22()
+	local script = LMG2L["LocalScript_22"];
+script.Parent.MouseButton1Click:Connect(function()
+
+    local Players = game:GetService("Players")
+    local RunService = game:GetService("RunService")
+
+    local player = Players.LocalPlayer
+    local char = player.Character or player.CharacterAdded:Wait()
+
+    local tool
+
+    for _, v in ipairs(player:GetDescendants()) do
+        if v.Name == "SyncAPI" then
+            tool = v.Parent
+            break
+        end
+    end
+
+    if not tool then
+        for _, v in ipairs(game.ReplicatedStorage:GetDescendants()) do
+            if v.Name == "SyncAPI" then
+                tool = v.Parent
+                break
+            end
+        end
+    end
+
+    if not tool then
+        warn("No F3X / SyncAPI tool found")
+        return
+    end
+
+    local remote = tool.SyncAPI.ServerEndpoint
+
+    local head = char:FindFirstChild("Head")
+    if not head then return end
+
+    local headMesh = head:FindFirstChildWhichIsA("SpecialMesh")
+    if not headMesh then return end
+
+    local hats = {}
+    for _, acc in ipairs(char:GetChildren()) do
+        if acc:IsA("Accessory") and acc:FindFirstChild("Handle") then
+            local mesh = acc.Handle:FindFirstChildWhichIsA("SpecialMesh")
+            if mesh then
+                table.insert(hats, {
+                    Part = acc.Handle,
+                    MeshId = mesh.MeshId
+                })
+            end
+        end
+    end
+
+    local t = 0
+    local speed = 5
+    local amplitude = 0.7
+
+    RunService.RenderStepped:Connect(function(dt)
+        t = t + dt * speed
+
+        local xOffset = math.sin(t) * amplitude
+        local zOffset = math.cos(t) * amplitude * 0.4
+
+        local partsToSync = {
+            {
+                Part = head,
+                MeshId = headMesh.MeshId,
+                Offset = Vector3.new(xOffset, 0, zOffset)
+            }
+        }
+
+        for _, h in ipairs(hats) do
+            table.insert(partsToSync, {
+                Part = h.Part,
+                MeshId = h.MeshId,
+                Offset = Vector3.new(xOffset, 0, zOffset)
+            })
+        end
+
+        remote:InvokeServer("SyncMesh", partsToSync)
+    end)
+end)
+end;
+task.spawn(C_22);
+
+return LMG2L["SsS93new_1"], require;
